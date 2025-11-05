@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khyati Pandey | Web Developer</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #fff;
+      padding: 20px 50px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      font-size: 1.5em;
+      color: #222;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #444;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #007bff;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .hero {
+      text-align: center;
+      padding-top: 100px;
+    }
+
+    .hero h2 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.1em;
+      color: #555;
+    }
+
+    .about, .skills, .projects, .contact {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .skills-list, .projects-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .skill, .project {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease;
+    }
+
+    .skill:hover, .project:hover {
+      transform: translateY(-5px);
+    }
+
+    .contact-info {
+      text-align: center;
+      margin-top: 30px;
+      line-height: 2;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #fff;
+      box-shadow: 0 -2px 8px rgba(0,0,0,0.05);
+      margin-top: 50px;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1>Khyati Pandey</h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Hi, I'm Khyati Pandey</h2>
+    <p>A passionate Web Developer who loves creating clean and functional websites.</p>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a dedicated and detail-oriented Web Developer with a strong passion for building responsive and user-friendly websites.
+      My goal is to combine design and functionality to deliver digital experiences that are both visually appealing and efficient.
+      I enjoy learning new technologies and continuously improving my skills in web development.
+    </p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React</div>
+      <div class="skill">Bootstrap</div>
+      <div class="skill">DBMS</div>
+      <div class="skill">PHP</div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="projects-list">
+      <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>A personal website showcasing my skills, projects, and contact information.</p>
+      </div>
+      <div class="project">
+        <h3>Online Food Delivery System</h3>
+        <p>A responsive web app built with PHP and MySQL for ordering food online.</p>
+      </div>
+      <div class="project">
+        <h3>Task Manager App</h3>
+        <p>A simple to-do list application built using React for managing daily tasks efficiently.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-info">
+      <p>📞 <strong>Phone:</strong> 9244796414</p>
+      <p>📧 <strong>Email:</strong> <a href="mailto:khyatipandey833@gmail.com">khyatipandey833@gmail.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Khyati Pandey | All Rights Reserved
+  </footer>
+
+</body>
+</html>
